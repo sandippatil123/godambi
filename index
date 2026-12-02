@@ -3,9 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <title>Title of the document</title>
+<link rel="stylesheet" href="style.css">
 </head>
-
+<nav>
+    <ul>
+        <li>About us</li>
+        <li>Projects</li>
+        <li>Career</li>
+        <li>Contact us</li>
+    </ul>
+</nav>
 <body>
+
 Content of the document......
 </body>
 
