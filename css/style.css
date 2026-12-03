@@ -30,3 +30,19 @@ nav ul li {
 nav ul li:hover {
     text-decoration: underline;
 }
+
+#sectionHero {
+    background-color: #007BFF;
+    color: white;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.container {
+    width: 80%;
+    margin: 20px auto;
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: flexbox;
+}
